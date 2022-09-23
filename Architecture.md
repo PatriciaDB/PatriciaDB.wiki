@@ -9,7 +9,7 @@ Above the PatriciaFileSystem we have built the Index and components we have used
 
 The PatriciaFileSystem  provides a very simple interface to the client.
 
-`java
+```java
 public interface PatriciaFileSystem {
 
     FSSnapshot getSnapshot();
@@ -33,4 +33,4 @@ public interface FSTransaction {
     // Commit this transaction (atomically)
     void commit();
 }
-`
+```
