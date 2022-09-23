@@ -1,4 +1,4 @@
-The following diagram is a simple architecture diagram of PatriciaDB.
+The following diagram is an architecture diagram of PatriciaDB.
 
 <img width="497" alt="PatriciaDB overview" src="https://user-images.githubusercontent.com/2762976/192052281-4256fb01-8c0b-42ff-a711-440193fe8a31.png">
 
@@ -34,3 +34,4 @@ public interface FSTransaction {
     void commit();
 }
 ```
+
